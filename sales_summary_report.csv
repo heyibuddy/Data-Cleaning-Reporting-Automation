@@ -1,0 +1,6 @@
+Product_Category,Total_Units_Ordered,Average_Unit_Price,Gross_Revenue,Transaction_Count
+Clothing,164.0,113.48,19966.81,13
+Electronics,315.0,504.8,164767.1,21
+Furniture,281.0,294.36,79532.83,22
+Office Supplies,261.0,68.7,20544.41,22
+Unknown,26.0,417.72,2766.32,2

@@ -1,0 +1,84 @@
+Transaction_ID,Product_Category,Region,Units_Sold,Unit_Price
+TXN0001,Electronics,North,24.0,305.52
+TXN0002,Furniture,South,24.0,106.37
+TXN0003,Electronics,West,2.0,104.43
+TXN0004,Furniture,South,17.0,381.11
+TXN0005,Furniture,West,,297.06
+TXN0006,Office Supplies,North,25.0,97.67
+TXN0007,Clothing,East,9.0,51.54
+TXN0008,Office Supplies,North,3.0,48.69
+TXN0009,Office Supplies,East,20.0,
+TXN0010,Electronics,West,18.0,182.36
+TXN0011,Clothing,North,18.0,83.9
+TXN0012,,South,23.0,13.0
+TXN0013,Furniture,East,3.0,520.42
+TXN0014,Electronics,West,9.0,451.8
+TXN0015,Office Supplies,South,12.0,45.86
+TXN0016,Office Supplies,North,20.0,78.02
+TXN0017,Furniture, unknown ,15.0,258.7
+TXN0018,Furniture,East,25.0,476.8
+TXN0019,Furniture,North,,270.64
+TXN0020,Electronics,South,19.0,798.62
+TXN0021,Office Supplies,South,21.0,62.41
+TXN0022,Clothing,South,9.0,47.81
+TXN0023, electronics ,West,19.0,50.93
+TXN0024,Furniture,South,17.0,321.43
+TXN0025,Electronics,North,5.0,594.51
+TXN0026,Clothing,North,13.0,104.68
+TXN0027,Clothing,East,18.0,217.28
+TXN0028,Electronics,North,22.0,805.53
+TXN0029,Office Supplies,East,4.0,38.75
+TXN0030,Furniture,West,1.0,
+TXN0031,Office Supplies,South,17.0,109.95
+TXN0032,Office Supplies, north ,5.0,48.0
+TXN0033,Furniture,North,20.0,228.29
+TXN0034,Electronics,North,12.0,800.55
+TXN0035,Office Supplies,South,2.0,32.7
+TXN0036,Electronics,North,24.0,478.51
+TXN0037,Electronics,South,5.0,621.0
+TXN0038,Furniture,East,,529.84
+TXN0039,Clothing,South,18.0,192.49
+TXN0040,Furniture,East,13.0,597.33
+TXN0041,Office Supplies,West,17.0,56.92
+TXN0042,Furniture,South,3.0,235.95
+TXN0043,Furniture,South,1.0,89.05
+TXN0044,,South,3.0,822.44
+TXN0045,Office Supplies,North,17.0,32.37
+TXN0046,Clothing,South,18.0,46.09
+TXN0047,Clothing,South,16.0,204.76
+TXN0048,Furniture,North,4.0,412.44
+TXN0049,Office Supplies,West,14.0,58.71
+TXN0050,Electronics,North,2.0,410.15
+TXN0051,Office Supplies,North,8.0,27.03
+TXN0052,Clothing,South,14.0,
+TXN0053,Clothing,South,3.0,119.14
+TXN0054,Electronics,North,21.0,899.41
+TXN0055,Electronics,North,25.0,775.93
+TXN0056,Furniture, unknown ,16.0,314.75
+TXN0057,Clothing,North,6.0,104.06
+TXN0058,Clothing,East,15.0,82.03
+TXN0059,Clothing,South,7.0,84.73
+TXN0060,Electronics,North,24.0,337.16
+TXN0061,Electronics,West,17.0,833.9
+TXN0062,Furniture,North,17.0,94.06
+TXN0063,Furniture,North,20.0,87.38
+TXN0064, electronics ,West,4.0,567.88
+TXN0065,Furniture,North,20.0,95.09
+TXN0066,Office Supplies,East,7.0,82.02
+TXN0067,Office Supplies,South,9.0,50.52
+TXN0068,Office Supplies,West,11.0,111.84
+TXN0069,Electronics,North,15.0,589.35
+TXN0070,Electronics,North,18.0,254.79
+TXN0071,Office Supplies, north ,12.0,106.3
+TXN0072,Furniture,East,10.0,136.76
+TXN0073,Office Supplies,North,22.0,98.97
+TXN0074,Office Supplies,North,5.0,35.41
+TXN0075,Electronics,South,9.0,311.04
+TXN0076,Furniture,East,7.0,428.12
+TXN0077,Office Supplies,West,9.0,109.11
+TXN0078,Electronics,North,21.0,427.33
+TXN0079,Office Supplies,North,1.0,43.36
+TXN0080,Furniture,East,6.0,457.68
+TXN0011,Clothing,North,18.0,83.9
+TXN0021,Office Supplies,South,21.0,62.41
+TXN0036,Electronics,North,24.0,478.51
